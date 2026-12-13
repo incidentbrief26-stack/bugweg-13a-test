@@ -21,3 +21,8 @@ export function shippingCost(items, rules) {
   }
   return total > rules.threshold ? 0 : rules.fee;
 }
+
+// Review pipeline check: rounds a money amount to cents.
+function roundMoney(amount) {
+  return Math.round(amount * 100) / 100;
+}
