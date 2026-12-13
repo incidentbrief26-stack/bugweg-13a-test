@@ -26,3 +26,8 @@ export function shippingCost(items, rules) {
 function roundMoney(amount) {
   return Math.round(amount * 100) / 100;
 }
+
+// Second review pipeline check.
+function isFreeShipping(total) {
+  return total >= 50;
+}
